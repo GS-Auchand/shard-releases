@@ -12,7 +12,7 @@
 
 ---
 
-Shard is a fast, modern frontend for [GemStone IV](https://www.play.net/gs4/) — a
+Shard is a fast, modern frontend for [GemStone IV](https://www.play.net/gs4/): a
 ground-up replacement for the old Wrayth / Stormfront client, built with Electron,
 React, and TypeScript. It speaks the game's protocol natively and renders the
 stream into clean, dockable panels.
@@ -21,7 +21,7 @@ stream into clean, dockable panels.
 
 1. Open the [latest release](https://github.com/GS-Auchand/shard-releases/releases/latest).
 2. Download **`Shard-Setup-<version>.exe`** (Windows).
-3. Run it — Shard installs for your user and launches itself.
+3. Run it. Shard installs for your user and launches itself.
 
 Shard **updates itself automatically**: once installed, it checks for new versions
 on launch and installs them silently in the background, so you only ever download
@@ -32,13 +32,13 @@ an installer once.
 
 ## What you get
 
-- **Native GemStone IV protocol** — room, vitals, hands, spell prep, active spells,
+- **Native GemStone IV protocol:** room, vitals, hands, spell prep, active spells,
   injuries, encumbrance, experience, and more, each parsed into its own panel.
-- **A layout that's yours** — a drag-resizable panel grid you arrange however you
+- **A layout that's yours:** a drag-resizable panel grid you arrange however you
   like, saved per character.
-- **Power tools** — macros, custom highlights, scripts, in-app maps, ambient
-  themes, and multi-character login (Facets).
-- **Lich, optional** — connect through Lich for scripting, or go straight to the
+- **Power tools:** macros, custom highlights, scripts, in-app maps, ambient themes,
+  and multi-character login (Facets).
+- **Lich, optional:** connect through Lich for scripting, or go straight to the
   game. Your call, per character.
 
 ## Requirements
@@ -47,7 +47,7 @@ an installer once.
 - A GemStone IV account.
 
 > macOS `.dmg` builds are attached to each release as well, but they're unsigned
-> and don't auto-update yet — treat them as experimental.
+> and don't auto-update yet, so treat them as experimental.
 
 ## About this repository
 
