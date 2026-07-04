@@ -1,29 +1,29 @@
 <div align="center">
 
-# Shard
+# Saga
 
 **A modern client for GemStone IV.**
 
-[![Latest release](https://img.shields.io/github/v/release/GS-Auchand/shard-releases?label=latest&color=608cf0)](https://github.com/GS-Auchand/shard-releases/releases/latest)
+[![Latest release](https://img.shields.io/github/v/release/GS-Auchand/saga-releases?label=latest&color=608cf0)](https://github.com/GS-Auchand/saga-releases/releases/latest)
 
-### [⬇&nbsp; Download the latest version](https://github.com/GS-Auchand/shard-releases/releases/latest)
+### [⬇&nbsp; Download the latest version](https://github.com/GS-Auchand/saga-releases/releases/latest)
 
 </div>
 
 ---
 
-Shard is a fast, modern frontend for [GemStone IV](https://www.play.net/gs4/): a
+Saga is a fast, modern frontend for [GemStone IV](https://www.play.net/gs4/): a
 ground-up replacement for the old Wrayth / Stormfront client, built with Electron,
 React, and TypeScript. It speaks the game's protocol natively and renders the
 stream into clean, dockable panels.
 
 ## Download & install
 
-1. Open the [latest release](https://github.com/GS-Auchand/shard-releases/releases/latest).
-2. Download **`Shard-Setup-<version>.exe`** (Windows).
-3. Run it. Shard installs for your user and launches itself.
+1. Open the [latest release](https://github.com/GS-Auchand/saga-releases/releases/latest).
+2. Download **`Saga-Setup-<version>.exe`** (Windows).
+3. Run it. Saga installs for your user and launches itself.
 
-Shard **updates itself automatically**: once installed, it checks for new versions
+Saga **updates itself automatically**: once installed, it checks for new versions
 on launch and installs them silently in the background, so you only ever download
 an installer once.
 
@@ -51,8 +51,8 @@ an installer once.
 
 ## About this repository
 
-This repo hosts the **downloads and the auto-update feed** for Shard. The source
+This repo hosts the **downloads and the auto-update feed** for Saga. The source
 code is maintained privately; only the published builds live here.
 
-Shard is an independent project and is not affiliated with or endorsed by
+Saga is an independent project and is not affiliated with or endorsed by
 Simutronics. GemStone IV is a trademark of Simutronics Corp.
