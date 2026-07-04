@@ -2,7 +2,7 @@
 
 # Saga
 
-**A modern client for GemStone IV.**
+**A modern client for GemStone IV and DragonRealms**
 
 [![Latest release](https://img.shields.io/github/v/release/GS-Auchand/saga-releases?label=latest&color=608cf0)](https://github.com/GS-Auchand/saga-releases/releases/latest)
 
@@ -12,7 +12,7 @@
 
 ---
 
-Saga is a fast, modern frontend for [GemStone IV](https://www.play.net/gs4/): a
+Saga is a fast, modern frontend for [GemStone IV](https://www.play.net/gs4/) and DragonRealms: a
 ground-up replacement for the old Wrayth / Stormfront client, built with Electron,
 React, and TypeScript. It speaks the game's protocol natively and renders the
 stream into clean, dockable panels.
@@ -32,7 +32,7 @@ an installer once.
 
 ## What you get
 
-- **Native GemStone IV protocol:** room, vitals, hands, spell prep, active spells,
+- **Native GemStone IV and DragonRealms protocol:** room, vitals, hands, spell prep, active spells,
   injuries, encumbrance, experience, and more, each parsed into its own panel.
 - **A layout that's yours:** a drag-resizable panel grid you arrange however you
   like, saved per character.
@@ -44,7 +44,7 @@ an installer once.
 ## Requirements
 
 - **Windows 10 / 11** (x64; also runs on ARM64 via emulation).
-- A GemStone IV account.
+- A GemStone IV or DragonRealms account.
 
 > macOS `.dmg` builds are attached to each release as well, but they're unsigned
 > and don't auto-update yet, so treat them as experimental.
